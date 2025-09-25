@@ -1,0 +1,32 @@
+CREATE DATABASE mvc;
+
+CREATE TABLE contact
+(
+id INT AUTO_INCREMENT PRIMARY KEY,
+nom VARCHAR(30) NOT NULL,
+email VARCHAR(100) NOT NULL,
+message TEXT NOT NULL
+);
+
+array(4) {
+[0]=> array(4) {
+["id"]=> int(5)
+["nom_produit"]=> string(8) "chacolat"
+["description"]=> string(25) "chocolat de milka fondant"
+["prix"]=> int(3)
+}
+
+[1]=> array(4) {
+["id"]=> int(4)
+["nom_produit"]=> string(5) "pizza"
+["description"]=> string(25) " une pizza à l'italienne"
+["prix"]=> int(25)
+}
+
+[2]=> array(4) {
+["id"]=> int(3)
+["nom_produit"]=> string(4) "Lait"
+["description"]=> string(20) "Un lait pur est doux"
+["prix"]=> int(13)
+}
+[3]=> array(4) { ["id"]=> int(1) ["nom_produit"]=> string(4) "Pain" ["description"]=> string(25) "Une baguette croutillante" ["prix"]=> int(10) } }
